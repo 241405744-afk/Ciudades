@@ -1,0 +1,23 @@
+ <html>
+    <center>
+        <h1>china</h1>
+        <img src="china.jpg"
+        <br><br>
+        <dl>
+            <li>Pekín</dl>
+            <il> Shanghái</il>
+            <il> Guangzhou (Cantón) </il>
+            <li>Shenzhen </li>
+            <li> Tianjin</li>
+            <li> Chengdu</li>
+            <li>Hangzhou </li>
+            <li>Wuhan</li>
+            <li>Chongqing</li>
+            <li>Nanjing </li>
+        </dl>
+        <br><br>
+        <a href="1.html"> 
+            <img src="china.jpg"
+        </a>
+    </center>
+</html>

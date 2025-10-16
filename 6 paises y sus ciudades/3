@@ -1,0 +1,23 @@
+<html>
+    <center>
+        <h1>alemania</h1>
+        <img src="alemania.jpg"
+        <br><br>
+        <dl>
+            <li>Berlín </li>
+            <il> Hamburgo</il>
+            <il>Múnich </il>
+            <li>Colonia </li>
+            <li>Fráncfort del Meno </li>
+            <li> Stuttgart</li>
+            <li> Düsseldorf</li>
+            <li>Dortmund </li>
+            <li>Essen </li>
+            <li>Leipzig </li>
+        </dl>
+        <br><br>
+        <a href="1.html"> 
+            <img src="alemania.jpg"
+        </a>
+    </center>
+</html>

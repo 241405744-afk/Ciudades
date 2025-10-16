@@ -1,0 +1,23 @@
+<html>
+    <center>
+        <h1>reino unido</h1>
+        <img src="reino unido.jpg"
+        <br><br>
+        <dl>
+            <li>Londres </li>
+            <il>Birmingham </il>
+            <il> Mánchester </il>
+            <li>Glasgow</li>
+            <li> Liverpool</li>
+            <li>Bristol </li>
+            <li>Sheffield </li>
+            <li> Leeds</li>
+            <li> Edimburgo</li>
+            <li>Leicester </li>
+        </dl>
+        <br><br>
+        <a href="1.html"> 
+            <img src="reino unido.jpg"
+        </a>
+    </center>
+</html>

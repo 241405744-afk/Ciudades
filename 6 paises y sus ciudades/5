@@ -1,0 +1,23 @@
+<html>
+    <center>
+        <h1>japon</h1>
+        <img src="japon.png"
+        <br><br>
+        <dl>
+            <li>Tokio</li>
+            <il> Osaka</il>
+            <il> Yokohama </il>
+            <li> Nagoya</li>
+            <li>Kobe </li>
+            <li>Kioto </li>
+            <li>Sapporo </li>
+            <li>Fukuoka</li>
+            <li>Kawasak</li>
+            <li>Saitama </li>
+        </dl>
+        <br><br>
+        <a href="1.html"> 
+            <img src="japon.png"
+        </a>
+    </center>
+</html>
